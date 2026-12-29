@@ -1,0 +1,386 @@
+{
+ "features": [
+  "age",
+  "years_at_company",
+  "years_in_current_role",
+  "distance_from_home_km",
+  "job_satisfaction",
+  "environment_satisfaction",
+  "work_life_balance",
+  "num_companies_worked",
+  "training_hours_last_year",
+  "performance_rating_last_review",
+  "promotion_last_5years",
+  "manager_changes_count",
+  "remote_work_ratio",
+  "engagement_survey_score",
+  "absenteeism_days",
+  "salary_hike_percent",
+  "monthly_income",
+  "days_since_reference",
+  "role_stagnation_ratio",
+  "overtime_strain",
+  "gender_Male",
+  "gender_Other",
+  "department_HR",
+  "department_IT",
+  "department_Operations",
+  "department_R&D",
+  "department_Sales",
+  "job_role_Executive",
+  "job_role_Lead",
+  "job_role_Manager",
+  "job_role_Senior Executive",
+  "job_role_Senior Manager",
+  "education_field_Business",
+  "education_field_Engineering",
+  "education_field_HR",
+  "education_field_Marketing",
+  "education_field_Science",
+  "overtime_Yes",
+  "business_travel_Travel_Frequently",
+  "business_travel_Travel_Rarely",
+  "tenure_band_Low",
+  "tenure_band_Medium",
+  "tenure_band_Very High"
+ ],
+ "risk_cut": 0.5,
+ "perf_cut": 77.9928510398475,
+ "raw_shape": [
+  5566,
+  27
+ ],
+ "clean_rows": 5500,
+ "n_features": 43,
+ "classification": {
+  "Logistic Regression": {
+   "Accuracy": 0.89,
+   "Precision": 0.7607361963190185,
+   "Recall": 0.6019417475728155,
+   "F1": 0.6720867208672087,
+   "ROC-AUC": 0.9248713103538151
+  },
+  "Decision Tree": {
+   "Accuracy": 0.8927272727272727,
+   "Precision": 0.7558139534883721,
+   "Recall": 0.6310679611650486,
+   "F1": 0.6878306878306878,
+   "ROC-AUC": 0.9028637518733305
+  },
+  "Random Forest": {
+   "Accuracy": 0.89,
+   "Precision": 0.8195488721804511,
+   "Recall": 0.529126213592233,
+   "F1": 0.6430678466076696,
+   "ROC-AUC": 0.9031243891314265
+  },
+  "KNN": {
+   "Accuracy": 0.8054545454545454,
+   "Precision": 0.44285714285714284,
+   "Recall": 0.15048543689320387,
+   "F1": 0.2246376811594203,
+   "ROC-AUC": 0.6812569231771681
+  },
+  "Naive Bayes": {
+   "Accuracy": 0.8445454545454546,
+   "Precision": 0.5845410628019324,
+   "Recall": 0.587378640776699,
+   "F1": 0.585956416464891,
+   "ROC-AUC": 0.8450674398905325
+  },
+  "Tuned Random Forest": {
+   "Accuracy": 0.88,
+   "Precision": 0.6608695652173913,
+   "Recall": 0.7378640776699029,
+   "F1": 0.6972477064220184,
+   "ROC-AUC": 0.9105091114441476
+  },
+  "Logistic Regression (balanced)": {
+   "Accuracy": 0.8345454545454546,
+   "Precision": 0.5365853658536586,
+   "Recall": 0.8543689320388349,
+   "F1": 0.6591760299625468,
+   "ROC-AUC": 0.9237961816641689
+  },
+  "Voting Ensemble": {
+   "Accuracy": 0.8836363636363637,
+   "Precision": 0.7096774193548387,
+   "Recall": 0.6407766990291263,
+   "F1": 0.673469387755102,
+   "ROC-AUC": 0.9125833496231619
+  }
+ },
+ "regression": {
+  "Linear Regression": {
+   "R2": 0.37579838019960987,
+   "RMSE": 7.893178816975619,
+   "MAE": 6.311280608114061
+  },
+  "Decision Tree Regressor": {
+   "R2": 0.05520403728392553,
+   "RMSE": 9.710878277551595,
+   "MAE": 7.742619534176389
+  },
+  "Random Forest Regressor": {
+   "R2": 0.33431101563880417,
+   "RMSE": 8.151268168910654,
+   "MAE": 6.537796433254
+  },
+  "KNN Regressor": {
+   "R2": 0.09173590661728104,
+   "RMSE": 9.521285081195847,
+   "MAE": 7.708788311688312
+  },
+  "Tuned Random Forest Regressor": {
+   "R2": 0.342589314230726,
+   "RMSE": 8.100426308979298,
+   "MAE": 6.49159579190314
+  }
+ },
+ "best_params": {
+  "max_depth": 14,
+  "n_estimators": 100
+ },
+ "cv_f1_mean": 0.7027665877656053,
+ "cv_f1_std": 0.021620088986008985,
+ "cv_f1_tuned": 0.7033868184766565,
+ "cv_f1_default": 0.6669752137611251,
+ "cv_f1_logistic": 0.6887157652215901,
+ "seed_f1": [
+  0.702355460385439,
+  0.7494553376906318,
+  0.6989010989010989
+ ],
+ "no_income_auc": 0.5345960705546204,
+ "strict_auc": 0.9109054972741686,
+ "confusion": [
+  [
+   816,
+   78
+  ],
+  [
+   54,
+   152
+  ]
+ ],
+ "baseline_rmse": 9.995451438340293,
+ "rmse_needed": 5.6515098021649885,
+ "lin_cv_r2": 0.4154028344682854,
+ "rf_cv_r2": 0.3691609236559489,
+ "attrition_rate": 0.18763636363636363,
+ "perf_mean": 74.9478509090909,
+ "segments": [
+  {
+   "segment": "At risk, lower potential",
+   "employees": 795,
+   "actually_left": 0.669,
+   "actual_performance": 70.778,
+   "still_employed": 263,
+   "median_income": 30823.28
+  },
+  {
+   "segment": "Priority: retain now",
+   "employees": 407,
+   "actually_left": 0.619,
+   "actual_performance": 82.301,
+   "still_employed": 155,
+   "median_income": 29991.0
+  },
+  {
+   "segment": "Stable",
+   "employees": 2871,
+   "actually_left": 0.064,
+   "actual_performance": 71.263,
+   "still_employed": 2686,
+   "median_income": 73065.47
+  },
+  {
+   "segment": "High potential, stable",
+   "employees": 1427,
+   "actually_left": 0.044,
+   "actual_performance": 82.587,
+   "still_employed": 1364,
+   "median_income": 71688.26
+  }
+ ],
+ "sweep": [
+  {
+   "threshold": 0.1,
+   "precision": 0.242,
+   "recall": 0.989,
+   "F1": 0.389,
+   "flagged": 0.768
+  },
+  {
+   "threshold": 0.2,
+   "precision": 0.431,
+   "recall": 0.924,
+   "F1": 0.588,
+   "flagged": 0.402
+  },
+  {
+   "threshold": 0.3,
+   "precision": 0.546,
+   "recall": 0.856,
+   "F1": 0.667,
+   "flagged": 0.294
+  },
+  {
+   "threshold": 0.4,
+   "precision": 0.603,
+   "recall": 0.815,
+   "F1": 0.693,
+   "flagged": 0.254
+  },
+  {
+   "threshold": 0.5,
+   "precision": 0.655,
+   "recall": 0.762,
+   "F1": 0.704,
+   "flagged": 0.218
+  },
+  {
+   "threshold": 0.6,
+   "precision": 0.727,
+   "recall": 0.659,
+   "F1": 0.691,
+   "flagged": 0.17
+  },
+  {
+   "threshold": 0.7,
+   "precision": 0.813,
+   "recall": 0.443,
+   "F1": 0.574,
+   "flagged": 0.102
+  },
+  {
+   "threshold": 0.8,
+   "precision": 0.858,
+   "recall": 0.11,
+   "F1": 0.195,
+   "flagged": 0.024
+  },
+  {
+   "threshold": 0.9,
+   "precision": NaN,
+   "recall": 0.0,
+   "F1": 0.0,
+   "flagged": 0.0
+  }
+ ],
+ "income_bands": [
+  {
+   "band": "Under 30k",
+   "attrition rate": 0.8583473861720068,
+   "employees": 593
+  },
+  {
+   "band": "30-45k",
+   "attrition rate": 0.43304843304843305,
+   "employees": 702
+  },
+  {
+   "band": "45-60k",
+   "attrition rate": 0.13229166666666667,
+   "employees": 960
+  },
+  {
+   "band": "60-75k",
+   "attrition rate": 0.05924170616113744,
+   "employees": 1266
+  },
+  {
+   "band": "Over 75k",
+   "attrition rate": 0.008590197069226882,
+   "employees": 1979
+  }
+ ],
+ "departments": [
+  {
+   "department": "Finance",
+   "attrition_rate": 0.209,
+   "median_engagement": 64.9,
+   "employees": 885
+  },
+  {
+   "department": "IT",
+   "attrition_rate": 0.192,
+   "median_engagement": 65.0,
+   "employees": 913
+  },
+  {
+   "department": "HR",
+   "attrition_rate": 0.19,
+   "median_engagement": 64.9,
+   "employees": 927
+  },
+  {
+   "department": "Operations",
+   "attrition_rate": 0.188,
+   "median_engagement": 64.9,
+   "employees": 955
+  },
+  {
+   "department": "Sales",
+   "attrition_rate": 0.184,
+   "median_engagement": 64.9,
+   "employees": 975
+  },
+  {
+   "department": "R&D",
+   "attrition_rate": 0.162,
+   "median_engagement": 64.9,
+   "employees": 845
+  }
+ ],
+ "top_reg": {
+  "job_satisfaction": 4.239,
+  "work_life_balance": 3.066,
+  "environment_satisfaction": 2.909,
+  "training_hours_last_year": 2.733,
+  "overtime_Yes": -2.087,
+  "business_travel_Travel_Frequently": 0.367,
+  "years_in_current_role": 0.327,
+  "engagement_survey_score": -0.308
+ },
+ "perm": {
+  "monthly_income": 0.4011,
+  "distance_from_home_km": 0.0031,
+  "training_hours_last_year": 0.003,
+  "work_life_balance": 0.0017,
+  "gender_Male": 0.0013,
+  "promotion_last_5years": 0.0012
+ },
+ "fairness": [
+  {
+   "gender": "Female",
+   "employees": 495.0,
+   "left": 0.18,
+   "flagged": 0.212,
+   "recall": 0.708
+  },
+  {
+   "gender": "Male",
+   "employees": 582.0,
+   "left": 0.192,
+   "flagged": 0.203,
+   "recall": 0.75
+  },
+  {
+   "gender": "Other",
+   "employees": 23.0,
+   "left": 0.217,
+   "flagged": 0.304,
+   "recall": 1.0
+  }
+ ],
+ "tenure_corr": -0.0004768608577606352,
+ "joined_young": 347,
+ "risky": 0.83743231608877,
+ "safe": 0.1529543816116307,
+ "capped": {
+  "distance_from_home_km": 294,
+  "monthly_income": 81
+ },
+ "n_bad_rows": 57
+}

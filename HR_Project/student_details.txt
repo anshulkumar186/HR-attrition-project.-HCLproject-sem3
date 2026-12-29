@@ -1,0 +1,4 @@
+name = Anshul Kumar
+ERP = 0251BTCS144
+college = DBS GLOBAL UNIVERSITY
+github_link = https://github.com/anshulkumar186/HR-attrition-project.-HCLproject-sem3.git

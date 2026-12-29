@@ -1,0 +1,12 @@
+Problem,Column(s),Values affected,Action
+Duplicate rows,all columns,66,Removed
+Missing values,"education_field, environment_satisfaction, engagement_survey_score, distance_from_home_km, job_satisfaction, monthly_income",1729,Median (numbers) / most frequent (text)
+Numbers stored as text,monthly_income,796,"Symbols removed, converted to number"
+Mixed date formats,date_of_joining,639,Each format parsed with its own rule
+Casing / extra spaces,"department, overtime",1748,Trimmed and standardised
+Spelling mistakes,business_travel,341,Corrected with a mapping
+Impossible ages,age,33,Replaced with median
+Negative distances,distance_from_home_km,14,Replaced with median
+Negative incomes,monthly_income,10,Replaced with median
+Date and tenure disagree,"date_of_joining, years_at_company",5500,"Reported, cannot be repaired"
+Joined before age 18,"age, years_at_company",347,"Reported, cannot be repaired"

@@ -1,0 +1,32 @@
+﻿Column,Type,Description,Values,Cleaning,Role
+employee_id,Text,Unique employee code,EMP200000 to EMP205499,None needed,"Identifier, not used in models"
+age,Number,Age in years,20 to 64.0578,Values outside 18-65 replaced with median,Feature
+gender,Text,Gender,Female; Male; Other,None needed,Feature
+department,Text,Department,Finance; HR; IT; Operations; R&D; Sales,Casing and spaces standardised,Feature
+job_role,Text,Job level,Associate; Executive; Lead; Manager; Senior Executive; Senior Manager,None needed,Feature
+years_at_company,Number,Years with the company,0 to 32,None needed,Feature
+years_in_current_role,Number,Years in the current role,0 to 29.8,None needed,Feature
+distance_from_home_km,Number,Distance from home to work in km,0.5 to 35.4,243 missing values filled with median; Negative values replaced with median; high values capped,Feature
+education_field,Text,Field of study,Arts; Business; Engineering; HR; Marketing; Science,431 missing values filled with most frequent value,Feature
+job_satisfaction,Number,"Satisfaction with the job, 1 to 5",1 to 5,212 missing values filled with median,Feature
+environment_satisfaction,Number,"Satisfaction with the work environment, 1 to 5",1 to 5,323 missing values filled with median,Feature
+work_life_balance,Number,"Work-life balance rating, 1 to 5",1 to 5,None needed,Feature
+overtime,Text,Whether the employee works overtime,No; Yes,Casing and spaces standardised,Feature
+business_travel,Text,How often the employee travels for work,Non-Travel; Travel_Frequently; Travel_Rarely,Spelling corrected,Feature
+num_companies_worked,Number,Number of companies worked for,0 to 9,None needed,Feature
+training_hours_last_year,Number,Training hours in the last year,0 to 107.5,None needed,Feature
+performance_rating_last_review,Number,"Rating at the last review, 1 to 5",1 to 5,None needed,Feature
+promotion_last_5years,Number,Promotions in the last five years,0 to 6,None needed,Feature
+manager_changes_count,Number,Number of times the manager changed,0 to 6,None needed,Feature
+remote_work_ratio,Number,"Share of work done remotely, 0 to 1",0 to 1,None needed,Feature
+engagement_survey_score,Number,"Engagement survey score, 0 to 100",4.7 to 100,313 missing values filled with median,Feature
+absenteeism_days,Number,Days absent,0 to 12,None needed,Feature
+salary_hike_percent,Number,Last salary increase in percent,0 to 33.6,None needed,Feature
+performance_score_next_year,Number,"Performance score next year, 0 to 100",40.17 to 100,None needed,Regression target
+attrition,Text,Whether the employee left,No; Yes,None needed,Classification target
+monthly_income,Number,Monthly income in currency units,12000 to 144285,207 missing values filled with median; Symbols removed; negative values replaced with median; high values capped,Feature
+date_of_joining,Date,Joining date (YYYY-MM-DD),2015-01-01 to 2025-12-13,Three formats parsed separately,Used only to create days_since_reference
+days_since_reference,Number,Days between joining and the latest joining date in the data,0 to 3999,None needed,Engineered feature
+role_stagnation_ratio,Number,Years in current role / (years at company + 1),0 to 0.942029,None needed,Engineered feature
+overtime_strain,Number,"0 without overtime, otherwise 6 minus work-life balance",0 to 5,None needed,Engineered feature
+tenure_band,Text,Years at company in four equal-sized groups,High; Low; Medium; Very High,None needed,Engineered feature
